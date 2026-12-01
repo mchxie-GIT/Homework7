@@ -1,16 +1,4 @@
-CS526 Homework 7
-
-Use the Homework7 folder on the main branch. Run the commands below from
-inside Homework7. All programs use Python 3 and need no extra packages.
-After placing this folder in the root of the existing Git repository,
-commit it on main. Do not also create a Homework7 branch.
-From the repository root:
-git add Homework7
-git commit -m "Complete Homework 7"
-git push origin main
-Submit the repository link through Blackboard.
-
-Problem 1 - Merge Sort, Quick Sort, and Insertion Sort
+Problem 1: Merge Sort, Quick Sort, and Insertion Sort
 
 Merge sort splits the list into halves until each piece has at most one
 value. It merges two sorted halves by comparing their front values and
@@ -39,7 +27,7 @@ The three input files contain 15, 50, and 500 integers. They include
 negative numbers and repeated values. Each run prints every input value
 in its original order, followed by every sorted value.
 
-Problem 2 - LSD Radix Sort
+Problem 2: LSD Radix Sort
 
 I use base 10. Radix sort starts with the ones digit, then the tens digit,
 and continues through the largest value's highest digit. Each pass uses
@@ -63,7 +51,7 @@ Research source: UC Berkeley, CS 61BL, Lab 22: Counting Sorts,
 https://cs61bl.org/labs/lab22/
 The radix sort section explains digit passes and why stability matters.
 
-Problem 3 - Stable Matching
+Problem 3: Stable Matching
 
 Men's preferences are stored in a dictionary of lists in preference order.
 Each woman's rankings are stored in a dictionary that maps a man's name
@@ -117,11 +105,3 @@ python3 merge_sort.py inputs/large.txt > outputs/merge_sort_large.txt
 python3 quick_sort.py inputs/large.txt > outputs/quick_sort_large.txt
 python3 insertion_sort.py inputs/large.txt > outputs/insertion_sort_large.txt
 python3 radix_sort.py inputs/radix_large.txt > outputs/radix_sort_large.txt
-
-Output files and screenshots
-
-outputs/ contains the complete output of each run, including the full
-input and all couples for the matching runs. answers/ contains the supplied
-answer files used for comparison. screenshots/ contains terminal captures
-of the runs. Large outputs are saved first, then their start and end are
-shown in the terminal. No values are removed from the output files.
